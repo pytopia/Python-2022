@@ -10,9 +10,8 @@
 [Pytopia](https://www.pytopia.ai) Python Course Material. Including:
 
 - Python Basics
-- Object Oriented Programming
 - Modularization
 - Popular Python Packages
 - Advanced Python
-
+- hejazizo ???
 To register for the course, visit the [Pytopia Website](https://www.pytopia.ai/).
